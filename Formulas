@@ -1,2 +1,3 @@
-Aquí van las formulas.
+1.CACULAR [Horas] * [Precio]
+( HOUR([Horas]) + (MINUTE([Horas]) / 60) + (SECOND([Horas]) / 3600) ) * [Precio]
 
